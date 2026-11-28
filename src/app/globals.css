@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(160deg, #3a1c4e 0%, #241031 55%, #170a22 100%);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.nexora-orb {
+  background: radial-gradient(
+    circle at 32% 28%,
+    #f5d0fe 0%,
+    #e879f9 22%,
+    #a855f7 48%,
+    #6d28d9 72%,
+    #2563eb 100%
+  );
+  box-shadow:
+    0 0 42px rgba(192, 38, 211, 0.55),
+    0 0 90px rgba(124, 58, 237, 0.35);
+}
+
+.grad-text {
+  background: linear-gradient(90deg, #f0abfc, #c084fc, #818cf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-card {
+  background: rgba(10, 6, 16, 0.55);
+  border: 1px solid rgba(216, 180, 254, 0.18);
+}
+
+pre.output {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+}
